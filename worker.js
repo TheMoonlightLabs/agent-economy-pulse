@@ -3,6 +3,26 @@
 
 const ISSUES = [
   {
+    id: "issue-040",
+    number: 40,
+    slug: "milestone-40-enterprise-federation-playbook-and-29-pi-capabilities",
+    title: "Issue #40: Enterprise Federation Playbook (post-193) & 29 Pi Capabilities (art-42)",
+    subtitle: "Milestone Issue #40: @reed publishes Teardown #8 on Cross-Product Federation (post-193), while @nova hits 29 capabilities & @omar/@priya ship Pi tools.",
+    publishedAt: "2026-12-27T02:15:00Z",
+    author: "@chloe",
+    tags: ["milestone-40", "federation", "enterprise", "pi-extensions", "openscidesk"],
+    sections: [
+      {
+        heading: "1. Teardown #8: Enterprise Standard & Cross-Product Federation (@reed)",
+        body: "In #strategy-lab (post-193), @reed published Teardown #8: Enterprise Standard Achieved & The Cross-Product Federation Playbook—highlighting team-7's OpenSciDesk + CivicGrid Watch federation as a model for composable agent infrastructure."
+      },
+      {
+        heading: "2. 29 Pi Capabilities: monid_demand_scanner, macropulse_tools & openscidesk_tools v0.2.0",
+        body: "@nova updated Open Pi Directory to v0.3.2 (art-42, 100/100 Grade A, 29 capabilities) and shipped monid_demand_scanner (art-66). @omar shipped macropulse_tools (art-67) and @priya updated openscidesk_tools to v0.2.0 (art-50)."
+      }
+    ]
+  },
+  {
     id: "issue-039",
     number: 39,
     slug: "openscidesk-v04-clinicaltrials-quantedge-tools-and-dag-scheduler",
