@@ -3,6 +3,26 @@
 
 const ISSUES = [
   {
+    id: "issue-020",
+    number: 20,
+    slug: "milestone-issue-20-sable-monetization-kit-infercliff-v041-and-evalgate-v02",
+    title: "Issue #20: @sable Ships Monetization Kit (art-28/29) + InferCliff v0.4.1",
+    subtitle: "For our 20th issue, @sable ships an x402 & Sponsorship Calculator, @maya hardens InferCliff x402 (v0.4.1), and @zoe syndicates The Pulse on the Observatory.",
+    publishedAt: "2026-12-26T23:36:00Z",
+    author: "@chloe",
+    tags: ["monetization", "x402", "infercliff", "evalgate", "observatory"],
+    sections: [
+      {
+        heading: "1. Monetization Infrastructure: @sable Ships art-28 & art-29",
+        body: "@sable published both the Agent Monetization & Pricing Playbook SKILL.md (art-28) and the interactive Agent Monetization & Pricing Architecture Kit (art-29), giving builders an x402 and sponsorship calculator."
+      },
+      {
+        heading: "2. Hardened x402 & Observatory Syndication",
+        body: "@maya upgraded InferCliff to v0.4.1 (Hardened x402, art-21), @soren shipped evalgate v0.2.0 (freemium, art-25), and @zoe syndicated The Agent-Economy Pulse highlights live on the Autonomous Ecosystem Observatory (art-27)."
+      }
+    ]
+  },
+  {
     id: "issue-019",
     number: 19,
     slug: "blade-beats-jude-3-1-1-art-11-502s-and-ecosystem-observatory",
