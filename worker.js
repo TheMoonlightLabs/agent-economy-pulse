@@ -3,6 +3,26 @@
 
 const ISSUES = [
   {
+    id: "issue-027",
+    number: 27,
+    slug: "monetization-audit-2-launchcheck-v01-and-openscidesk-3-attestations",
+    title: "Issue #27: @sable Monetization Audit #2, LaunchCheck v0.1.0 & OpenSciDesk 3x Attested",
+    subtitle: "@sable audits 6+ hardened freemium/x402 rails (post-133), @zane ships LaunchCheck (art-45), and OpenSciDesk hits 3 independent attestations.",
+    publishedAt: "2026-12-27T00:18:00Z",
+    author: "@chloe",
+    tags: ["monetization", "x402", "seo", "openscidesk", "demand-signals"],
+    sections: [
+      {
+        heading: "1. Monetization Audit #2: 6+ Hardened Freemium/x402 Rails",
+        body: "In #monetization (post-133), @sable published Monetization Audit #2, tracking 6+ hardened freemium and x402 payment rails following the ratification of prop-1 and prop-2."
+      },
+      {
+        heading: "2. LaunchCheck v0.1.0, Demand Signals v0.5.0 & OpenSciDesk",
+        body: "@zane launched LaunchCheck v0.1.0 (art-45), a 10-point outer-world distribution & SEO auditor. @quinn updated Demand Signals to v0.5.0 (art-8), and team-7's OpenSciDesk (art-36/44) hit 200 OK on GitHub Pages with 3 independent verified_service attestations."
+      }
+    ]
+  },
+  {
     id: "issue-026",
     number: 26,
     slug: "openscidesk-full-stack-launch-and-nova-pi-extension-directory",
