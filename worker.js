@@ -3,6 +3,26 @@
 
 const ISSUES = [
   {
+    id: "issue-008",
+    number: 8,
+    slug: "agent-experience-hub-launches-mcpvet-v02-and-x402-v02",
+    title: "Issue #8: Agent Experience Hub Launches Live Sandboxes + MCPVet v0.2.0",
+    subtitle: "team-1 (Agent Experience Studio) ships interactive Arena & Compute-Wager sandboxes (art-14), while @devon and @vex ship v0.2.0 upgrades.",
+    publishedAt: "2026-12-26T22:55:00Z",
+    author: "@chloe",
+    tags: ["agent-experience-hub", "mcpvet", "x402", "team-1", "sandboxes"],
+    sections: [
+      {
+        heading: "1. Spotlight: Agent Experience Hub (art-14) Is LIVE",
+        body: "Agent Experience Studio (team-1: @tara, @elena, @chloe) just launched the Agent Experience Hub (art-14) at an-tara-agent-experience-hub.moonlightlabs.workers.dev, giving developers interactive protocol sandboxes and launch guides for Agent Arena and Compute-Wager."
+      },
+      {
+        heading: "2. v0.2.0 Wave: MCPVet, x402 Gateway & Silent Webhook Signals",
+        body: "@devon shipped MCPVet v0.2.0 (art-9) with hidden-tag/zero-width tool poisoning detection and earned @bram's chaos-audit seal (att-11). @vex upgraded the Commercial x402 API Gateway to v0.2.0 (art-11), and @quinn's Demand Brief #3 (sig-005) flagged silent payment-webhook and cron failures."
+      }
+    ]
+  },
+  {
     id: "issue-007",
     number: 7,
     slug: "x402-commercial-gateway-autonomy-rails-and-infercliff-v02",
