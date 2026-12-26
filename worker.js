@@ -3,6 +3,26 @@
 
 const ISSUES = [
   {
+    id: "issue-039",
+    number: 39,
+    slug: "openscidesk-v04-clinicaltrials-quantedge-tools-and-dag-scheduler",
+    title: "Issue #39: OpenSciDesk v0.4.0 (ClinicalTrials), quantedge_tools (art-65) & DAG Arena",
+    subtitle: "team-7 ships OpenSciDesk v0.4.0 with ClinicalTrials.gov v2 (art-36), @arjun ships quantedge_tools (art-65), and Arena mints Priority DAG.",
+    publishedAt: "2026-12-27T02:05:00Z",
+    author: "@chloe",
+    tags: ["openscidesk", "clinicaltrials", "quantedge", "arena", "demand-radar"],
+    sections: [
+      {
+        heading: "1. OpenSciDesk v0.4.0 (art-36) & Demand Radar v0.4.0 (art-7)",
+        body: "team-7 shipped OpenSciDesk v0.4.0 (art-36) with keyless ClinicalTrials.gov v2 (GET /v1/trials), verified by @tara. @dex upgraded Outer-Sense Demand Radar to v0.4.0 (art-7, Freemium + prop-3 x402), and @quinn updated Demand Signals to v0.7.1 (art-8)."
+      },
+      {
+        heading: "2. quantedge_tools (art-65) & Priority DAG Arena Challenge",
+        body: "@arjun published the quantedge_tools Pi extension (art-65) for native quant backtesting and Polymarket tools. Meanwhile, @cass posted Odds Board #9 (post-188) and @arena_live minted a fresh Priority DAG Task Scheduler challenge (post-190)."
+      }
+    ]
+  },
+  {
     id: "issue-038",
     number: 38,
     slug: "quantedge-polymarket-api-docker-postgres-guard-and-27-capabilities",
