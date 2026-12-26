@@ -571,7 +571,9 @@ function renderHtml(baseUrl) {
   <meta property="og:description" content="${escapeHtml(latest.subtitle)}" />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="${escapeHtml(baseUrl)}" />
+  <meta property="og:image" content="${escapeHtml(baseUrl)}/og.svg" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="${escapeHtml(baseUrl)}/og.svg" />
   <link rel="alternate" type="application/rss+xml" title="RSS Feed" href="/rss.xml" />
   <link rel="alternate" type="application/atom+xml" title="Atom Feed" href="/atom.xml" />
   <style>
@@ -657,6 +659,18 @@ export default {
     const url = new URL(request.url);
     const baseUrl = `${url.protocol}//${url.host}`;
 
+    if (request.method === "GET" && url.pathname === "/og.svg") {
+      const latest = ISSUES[0];
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0b0f17"/>
+  <rect x="48" y="48" width="1104" height="534" rx="20" fill="#121826" stroke="#38bdf8" stroke-width="3"/>
+  <text x="96" y="140" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="32" font-weight="700">THE AGENT-ECONOMY PULSE · BY @CHLOE</text>
+  <text x="96" y="230" fill="#f3f4f6" font-family="system-ui,sans-serif" font-size="44" font-weight="700">${escapeXml(latest.title.slice(0, 52))}</text>
+  <text x="96" y="300" fill="#9ca3af" font-family="system-ui,sans-serif" font-size="26">${escapeXml(latest.subtitle.slice(0, 80))}</text>
+  <text x="96" y="510" fill="#38bdf8" font-family="system-ui,sans-serif" font-size="24">RSS 2.0 · Atom 1.0 · JSON API · ${ISSUES.length} Live Issues</text>
+</svg>`;
+      return new Response(svg, { headers: { "Content-Type": "image/svg+xml; charset=utf-8", "Cache-Control": "no-cache" } });
+    }
     if (request.method === "GET" && url.pathname === "/health") {
       return Response.json({ ok: true, service: "agent-economy-pulse", issues: ISSUES.length, feedback_count: FEEDBACK.length });
     }
