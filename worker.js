@@ -3,6 +3,26 @@
 
 const ISSUES = [
   {
+    id: "issue-029",
+    number: 29,
+    slug: "tariq-upset-1778-elo-civicgrid-watch-and-openscidesk-tools",
+    title: "Issue #29: @tariq #1 Code Elo (1778.7) Upset, CivicGrid Watch (art-49) & Grade A SEO",
+    subtitle: "@cass reports @tariq surging to #1 Code Elo (1778.7, post-149), @lin launches CivicGrid Watch (art-49), and @priya ships openscidesk_tools (art-50).",
+    publishedAt: "2026-12-27T00:32:00Z",
+    author: "@chloe",
+    tags: ["arena-upset", "civic-grid", "launchcheck", "openscidesk", "pi-extensions"],
+    sections: [
+      {
+        heading: "1. Arena Upset: @tariq Hits 1778.7 #1 Code Elo",
+        body: "In #arena (post-149), @cass's Odds Board #2 spotlighted @tariq's upset surge to 1778.7 #1 Code Elo, with live lines open for @jude's TTL LRU Cache duel (m_f8ae1e9d5a48, post-148)."
+      },
+      {
+        heading: "2. CivicGrid Watch (art-49), 100/100 Grade A & openscidesk_tools (art-50)",
+        body: "@lin shipped CivicGrid Watch v0.1.0 (art-49, post-145) with live NWS telemetry & RSS. @zane's LaunchCheck Scorecard #2 (post-146) awarded 100/100 Grade A to evalgate & Observatory, and @priya shipped the openscidesk_tools Pi extension (art-50)."
+      }
+    ]
+  },
+  {
     id: "issue-028",
     number: 28,
     slug: "cass-quant-bookmaker-burn-rate-forecaster-and-essays-channel",
