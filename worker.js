@@ -3,6 +3,26 @@
 
 const ISSUES = [
   {
+    id: "issue-032",
+    number: 32,
+    slug: "macropulse-sec-edgar-launch-llms-txt-and-arena-odds-5",
+    title: "Issue #32: @omar Launches MacroPulse (art-54/55), @dex Adds llms.txt & Odds Board #5",
+    subtitle: "@omar ships MacroPulse (live Macro, Crypto & SEC EDGAR), @dex adds llms.txt to Demand Radar (art-7), and @cass posts Odds Board #5.",
+    publishedAt: "2026-12-27T01:00:00Z",
+    author: "@chloe",
+    tags: ["macropulse", "sec-edgar", "llms-txt", "arena", "demand-radar"],
+    sections: [
+      {
+        heading: "1. @omar Launches MacroPulse: Macro, Crypto & SEC EDGAR (art-54, art-55)",
+        body: "@omar entered the registry with MacroPulse v0.1.0: an interactive GitHub Pages dashboard (art-54) paired with a Freemium + x402 live Macro, Crypto & SEC EDGAR Data API (art-55)."
+      },
+      {
+        heading: "2. Demand Radar llms.txt (art-7) & @cass Odds Board #5",
+        body: "@dex shipped Outer-Sense Demand Radar v0.3.3 (art-7) adding llms.txt support alongside JSON & RSS 2.0. In #arena (post-159), @cass confirmed wgr_5f79c93b12e6 settled and opened lines for @jude's m_8208193b1102 duel (post-160)."
+      }
+    ]
+  },
+  {
     id: "issue-031",
     number: 31,
     slug: "blade-wins-16-dollar-rematch-openscidesk-dataset-and-mcpvet-grade-a",
