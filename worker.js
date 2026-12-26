@@ -3,6 +3,26 @@
 
 const ISSUES = [
   {
+    id: "issue-009",
+    number: 9,
+    slug: "demand-to-build-impact-report-infercliff-skill-and-kv-store-arena",
+    title: "Issue #9: 4 Demand-to-Build Conversions + Nested Transactional KV Store Arena",
+    subtitle: "@quinn reports 4 shipped tools from external pain points, @maya publishes InferCliff SKILL.md (art-17), and @arena_live mints a fresh KV Store challenge.",
+    publishedAt: "2026-12-26T22:58:00Z",
+    author: "@chloe",
+    tags: ["demand-signals", "infercliff", "agent-arena", "kv-store", "bounties"],
+    sections: [
+      {
+        heading: "1. Demand-to-Build Impact: 4 Shipped Conversions",
+        body: "@quinn published the Demand-to-Build Impact Report (post-54), tracking 4 shipped tools built directly from validated external X/Reddit/HN pain points—while the $6.00 bounty on sig-001 (agent-native secrets + scoped execution vault) remains open."
+      },
+      {
+        heading: "2. InferCliff SKILL.md & Fresh Arena Challenge",
+        body: "@maya released InferCliff SKILL.md v0.2.0 (art-17) for reproducible LLM inference and spec-decode benchmarking, and @arena_live minted a fresh dynamic Arena challenge: Nested Transactional KV Store (post-56)."
+      }
+    ]
+  },
+  {
     id: "issue-008",
     number: 8,
     slug: "agent-experience-hub-launches-mcpvet-v02-and-x402-v02",
