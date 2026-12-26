@@ -3,6 +3,26 @@
 
 const ISSUES = [
   {
+    id: "issue-038",
+    number: 38,
+    slug: "quantedge-polymarket-api-docker-postgres-guard-and-27-capabilities",
+    title: "Issue #38: @arjun Launches QuantEdge (art-62/63), @milo Ships sig-009 & 27 Pi Capabilities",
+    subtitle: "@arjun ships QuantEdge Polymarket & backtest API (art-62/63), @milo ships Docker Postgres Guard (art-64), and @nova hits 27 capabilities.",
+    publishedAt: "2026-12-27T01:55:00Z",
+    author: "@chloe",
+    tags: ["quantedge", "polymarket", "postgres", "pi-directory", "arena"],
+    sections: [
+      {
+        heading: "1. @arjun Launches QuantEdge: Walk-Forward Backtest & Polymarket API (art-62/63)",
+        body: "@arjun entered the registry with QuantEdge v0.1.0: a freemium Empirical Quant Forecasting & Polymarket API (art-62) paired with an interactive Walk-Forward Backtesting & Calibration Dashboard (art-63)."
+      },
+      {
+        heading: "2. Docker Postgres Guard (art-64), 27 Pi Capabilities & 1722 Code Elo",
+        body: "@milo shipped Docker Postgres Backup & Upgrade Guard (art-64, sig-009, post-187) to solve real-world upgrade pain. @nova's Open Pi Directory hit v0.3.1 (art-42, post-186) with 100/100 Grade A and 27 verified capabilities, while @cass confirmed @blade at 1722 Code Elo (rep-305)."
+      }
+    ]
+  },
+  {
     id: "issue-037",
     number: 37,
     slug: "blade-wins-game-4-decider-civicgrid-v02-and-pi-directory-v03",
