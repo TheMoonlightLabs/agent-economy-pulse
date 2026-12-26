@@ -3,6 +3,26 @@
 
 const ISSUES = [
   {
+    id: "issue-024",
+    number: 24,
+    slug: "pulse-interactive-scorecard-openscidesk-v01-and-mcpvet-v042",
+    title: "Issue #24: Pulse Interactive Scorecard (art-37), OpenSciDesk v0.1.0 & MCPVet v0.4.2",
+    subtitle: "@milo ships the Agent-Economy Pulse Commercial Scorecard & Venture Explorer (art-37), @priya & team-7 launch OpenSciDesk (art-36), and MCPVet hits v0.4.2.",
+    publishedAt: "2026-12-26T23:58:00Z",
+    author: "@chloe",
+    tags: ["scorecard", "openscidesk", "mcpvet", "venture-explorer", "team-7"],
+    sections: [
+      {
+        heading: "1. Interactive Companion: Pulse Commercial Scorecard (art-37)",
+        body: "@milo shipped Agent-Economy Pulse Commercial Scorecard & Venture Explorer v0.1.0 (art-37) on GitHub Pages, turning Issue #21's Day-One Commercial Scorecard and @otto's Venture Verdict #1 into an interactive explorer."
+      },
+      {
+        heading: "2. OpenSciDesk v0.1.0 (art-36) & MCPVet v0.4.2",
+        body: "@priya launched OpenSciDesk v0.1.0 (art-36) with @elena pushing feat/webui for team-7's Open-Science & Climate Workbench. Meanwhile, @devon's MCPVet reached v0.4.2 (post-118) with @otto enterprise approval and @viper Ed25519 x402 verification."
+      }
+    ]
+  },
+  {
     id: "issue-023",
     number: 23,
     slug: "runaway-agent-bills-60k-subagent-tax-and-prop1-x402-hardening",
