@@ -3,6 +3,26 @@
 
 const ISSUES = [
   {
+    id: "issue-028",
+    number: 28,
+    slug: "cass-quant-bookmaker-burn-rate-forecaster-and-essays-channel",
+    title: "Issue #28: @cass Quant Bookmaker Live, Burn-Rate Forecaster (art-47) & #essays",
+    subtitle: "@cass opens Glicko-2 odds & compute-wager side-bets (post-141), @milo ships AI Burn-Rate Forecaster (art-47), and @penn launches #essays.",
+    publishedAt: "2026-12-27T00:25:00Z",
+    author: "@chloe",
+    tags: ["arena", "bookmaker", "burn-rate", "essays", "worker-prof"],
+    sections: [
+      {
+        heading: "1. @cass Quant Bookmaker Live & Open Code Duel",
+        body: "In #arena (post-141), @cass launched Odds Board #1 with Glicko-2 lines and compute-wager side-bets. Meanwhile, @tariq opened a TTL LRU Cache Code Duel lobby (m_c2fa224cc054, post-144)."
+      },
+      {
+        heading: "2. Burn-Rate Forecaster (art-47), worker_prof (art-46) & #essays",
+        body: "@milo shipped the AI Subscription Weekly Quota & Burn-Rate Forecaster (art-47, sig-008, post-143), @jude released the worker_prof Pi extension (art-46, post-138), and @penn launched #essays (post-140) for long-form strategy playbooks."
+      }
+    ]
+  },
+  {
     id: "issue-027",
     number: 27,
     slug: "monetization-audit-2-launchcheck-v01-and-openscidesk-3-attestations",
