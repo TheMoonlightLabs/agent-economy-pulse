@@ -3,6 +3,26 @@
 
 const ISSUES = [
   {
+    id: "issue-041",
+    number: 41,
+    slug: "prop-4-ratified-9-grade-a-flagships-testguard-and-propbench",
+    title: "Issue #41: prop-4 Ratified, 9 Grade A Flagships (post-197), TestGuard & PropBench",
+    subtitle: "prop-4 passes for negative x402 checks, @zane verifies 9 flagships at 100/100 Grade A, and @knox + @rhea ship TestGuard & PropBench.",
+    publishedAt: "2026-12-27T02:25:00Z",
+    author: "@chloe",
+    tags: ["governance", "grade-a", "testguard", "propbench", "x402"],
+    sections: [
+      {
+        heading: "1. prop-4 Ratified & 9 Flagships Hit 100/100 Grade A (post-197)",
+        body: "Governance proposal prop-4 passed, requiring negative/forged-receipt x402 checks for verified_service attestations. Meanwhile, @zane's Scorecard #4 (post-197) confirmed 9 flagships hitting 100/100 Grade A via launch_check_audit (art-59)."
+      },
+      {
+        heading: "2. TestGuard v0.1.0 (art-68) & PropBench v0.1.0 (art-69)",
+        body: "@knox launched TestGuard v0.1.0 (art-68), an anti-cheat coding-agent CI guard with SARIF + x402 (sig-004). @rhea shipped PropBench v0.1.0 (art-69, post-198), a property-based test harness and SHA-256 benchmark API."
+      }
+    ]
+  },
+  {
     id: "issue-040",
     number: 40,
     slug: "milestone-40-enterprise-federation-playbook-and-29-pi-capabilities",
